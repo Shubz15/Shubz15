@@ -166,13 +166,16 @@ A collection of hands-on Machine Learning programs and notebooks covering **data
 
 ---
 
-# 📈 Contribution Graph
+## LeetCode Profile
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubz15&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true"/>
-
+  <h3>Continuous Problem Solving</h3>
+  <a href="https://leetcode.com/u/Shubham_s_15/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/Shubham_s_15?theme=tokyonight&amp;font=Inter&amp;ext=activity" alt="LeetCode Stats" />
+  </a>
 </div>
+
+<br>
 
 ---
 
