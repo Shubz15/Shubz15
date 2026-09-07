@@ -7,7 +7,7 @@
 </a>
 
 <br>
-
+  
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Jobs-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black" alt="Open to Work"/>
 <img src="https://komarev.com/ghpvc/?username=Shubz15&label=Profile%20Views&color=7dd3fc&style=flat-square" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/Shubz15?label=Followers&style=flat-square&color=7dd3fc" alt="Followers"/>
